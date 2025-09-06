@@ -1,0 +1,91 @@
+/* Reset */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  font-family: "Poppins", sans-serif;
+  background: #0d1117;
+  color: #e6edf3;
+  line-height: 1.6;
+}
+
+/* Headings */
+h1, h2, h3 { color: #58a6ff; }
+
+/* Links */
+a { color: #58a6ff; text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+/* Navbar */
+header {
+  background: rgba(20, 20, 20, 0.6);
+  backdrop-filter: blur(12px);
+  padding: 1rem 2rem;
+  position: sticky; top: 0; z-index: 1000;
+}
+nav { display: flex; justify-content: space-between; align-items: center; }
+nav ul { display: flex; gap: 1.5rem; list-style: none; }
+nav .btn {
+  background: #58a6ff; padding: 0.5rem 1rem;
+  border-radius: 8px; color: #fff;
+}
+
+/* Hero */
+#hero { display: flex; justify-content: space-between; align-items: center; padding: 4rem 2rem; }
+.hero-text { max-width: 60%; }
+.hero-img img {
+  width: 250px; height: 250px;
+  border-radius: 50%; border: 3px solid #58a6ff;
+  object-fit: cover;
+}
+.social-links a {
+  font-size: 1.5rem; margin-right: 1rem; color: #58a6ff;
+}
+
+/* Sections */
+section { padding: 3rem 2rem; }
+
+/* Cards */
+.card-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1.5rem;
+}
+.card {
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(15px);
+  padding: 1.2rem; border-radius: 12px;
+  transition: transform 0.3s;
+}
+.card:hover { transform: translateY(-5px); }
+
+/* Timeline (Education) */
+.timeline { display: flex; flex-direction: column; gap: 1rem; }
+.timeline-item {
+  padding: 1rem;
+  border-left: 3px solid #58a6ff;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 6px;
+}
+
+/* Certificates */
+#certificates ul { list-style: none; padding-left: 0; }
+#certificates li { margin: 0.8rem 0; }
+
+/* Contact */
+.contact-card {
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(10px);
+  padding: 1.5rem; border-radius: 15px;
+  max-width: 500px; margin: auto;
+}
+.contact-card p {
+  margin: 0.8rem 0; display: flex; align-items: center; gap: 0.5rem;
+}
+.contact-card i { color: #58a6ff; font-size: 1.2rem; }
+
+/* Footer */
+footer { text-align: center; padding: 1rem; background: #161b22; margin-top: 2rem; }
+
+/* Animation */
+.hidden { opacity: 0; transform: translateY(20px); transition: all 0.8s; }
+.visible { opacity: 1; transform: translateY(0); }
